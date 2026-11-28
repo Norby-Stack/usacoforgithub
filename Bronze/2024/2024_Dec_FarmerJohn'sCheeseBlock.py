@@ -26,4 +26,4 @@ for i in range(turns):
     if rowt[(z,x)] == length:
         amount += 1
     print(str(amount)+"\n")
-   
+    
