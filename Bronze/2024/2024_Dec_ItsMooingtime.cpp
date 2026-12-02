@@ -9,7 +9,7 @@ changing each character 26 times and checking only the 5 characters it effects.
 
 we only search for the substrings that have at least N of them and satisfy being a moo so if the 5 characters we effected
 creates a extra moo and if the amount of that moos is N-1 then that means that it works so we add it to the answer
-we also check if the amount of moos already exceed N  then we can also add that to ans
+we also check if the amount of moos already exceed N  then we can also add that to
 */
 
 
@@ -78,16 +78,16 @@ int main() {
                 string the_string = the_moo_segments_after[s];
                 
                 if (the_string[1] == the_string[2] && the_string[1] != the_string[0]){
-                    if (hashmap[the_moo_segments_after[s]] == N-1){
-                        int before_count = count(
-                            the_moo_segments_before.begin(),
-                            the_moo_segments_before.end(),
-                            the_string
-                        );
-                        if (hashmap[the_string] == N - 1 && before_count == 0) {
-                            ans.insert(the_string);
-                        }
+                    
+                    int before_count = count(
+                        the_moo_segments_before.begin(),
+                        the_moo_segments_before.end(),
+                        the_string
+                    );
+                    if (hashmap[the_string] == N - 1 && before_count == 0) {
+                        ans.insert(the_string);
                     }
+                    
                 }
             }
         }
