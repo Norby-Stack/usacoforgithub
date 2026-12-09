@@ -50,7 +50,7 @@ int main(){
 
     for (int i = 0; i < N; i++) {
         
-        cout << cow_pos[i] << ' ';;
+        cout << cow_pos[i] << ' ';
     }
 
 
