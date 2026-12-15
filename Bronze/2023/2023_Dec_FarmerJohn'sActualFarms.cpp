@@ -37,11 +37,11 @@ long long sol() {
             } else {
                 low = max(low, (h1 - h2) / (a2 - a1) + 1);
             }
-        } else if (a2 < a1) {
-            high = min(high, (h2 - h1 - 1) / (a1 - a2));
+        } else if (a2 < a1) {           
+            high = min(high, (h2 - h1 - 1) / (a1- a2));
         }
     }
-
+ 
     if (low <= high) {
         return low;
     } else {
